@@ -1,0 +1,19 @@
+services:
+  structurizr:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: structurizr-opencore:latest
+    container_name: structurizr-app
+    restart: unless-stopped
+    ports:
+      - "8082:8080"
+    volumes:
+      - ./workspace:/usr/local/structurizr
+    command: server
+    networks:
+      - structurizr-network
+
+networks:
+  structurizr-network:
+    driver: bridge

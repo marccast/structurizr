@@ -1,0 +1,13 @@
+# Dados gerados pelo Structurizr (runtime)
+workspace/.structurizr/
+workspace/*/workspace*.json
+workspace/*/workspace.properties
+
+# Workspaces antigos do modo local
+workspace/1-demo/
+workspace/2-novo-projeto/
+
+# Dados dos workspaces do servidor (criados pela UI)
+workspace/1/
+workspace/2/
+workspace/3/
